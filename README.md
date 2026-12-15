@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Phạm Việt Hùng
+- Mã học viên: 2A202603370
+- Lớp: K5-Track1
+- Bài đã chọn: C · Owlly (ScholarHub AI · P-080)
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Khoa / Trung tâm Hỗ trợ Học thuật trường đại học trả từ túi nhân sự trợ giảng (TA) theo mô hình Hybrid 3.000 đ/lượt giải đáp học thuật hoàn thành (gói nền 1 Khoa ~1.000 SV, 4.050 lượt/tháng = 12,15 triệu đ/tháng, tương đương 3–4 TA và rẻ hơn một nửa so với thuê 6 TA).
+- Dòng 2 · Mỗi đơn vị có lãi không: Có — tổng chi phí đủ 4 lớp là 3.960.081 đ/tháng, chia cho 4.050 job hoàn thành ra 978 đ/job, biên lãi gộp đạt 67,4% và eval hiện tại (67,5%) vượt ngưỡng sống còn (55,0%) tới 12,5 điểm %.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Nhúng trực tiếp qua plugin LTI 1.3 trên VNPT-LMS theo kênh Partner-led (VNPT Edu, biên sau chia 25% vẫn đạt 56,5%), bắt đầu bằng Pilot 1 tháng (~200 SV/môn, hỗ trợ nạp sẵn slide) và thuyết phục Ban Giám hiệu bằng 5 lớp guardrail chống bịa/chặn 100% giải hộ bài tập cùng báo cáo điểm "gãy" kiến thức kéo giảm tỷ lệ rớt môn.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp (đóng vai TS. Trần Minh Tuấn · Phó Trưởng Khoa)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Ngân sách phần mềm khóa sổ rồi, sinh viên toàn dùng ChatGPT miễn phí thì có bị "đắp chiếu" không? | Nhấn mạnh ngay ở Ô 1 & Ô 3: đi vào túi nhân sự/vận hành TA (không xin quỹ phần mềm) và nhúng thẳng plugin LTI 1.3 cạnh slide/video trên VNPT-LMS nơi sinh viên đang học |
+| Sinh viên bẻ lái làm hộ bài tập, AI sai ai chịu và mức giá làm sao giải trình với Ban Giám hiệu? | Hạ giá bán về 3.000 đ/lượt (12,15 triệu/tháng, tương đương 3–4 TA, biên 67,4%) và bổ sung "điểm gãy kiến thức giảm tỷ lệ rớt môn" vào báo cáo tháng ở Ô 4, kèm Socratic chặn giải hộ 100% |
+| Không thể ký cả năm cho 1.000 SV ngay, nếu giảng viên ngại nhập liệu thì sao? | Sửa mục Tháng 1 ở Ô 3 thành Pilot 1 tháng trên ~200 SV/môn và Owlly hỗ trợ nạp sẵn slide/đề cương ban đầu để giảng viên không tốn công, đạt chuẩn mới mở rộng |
